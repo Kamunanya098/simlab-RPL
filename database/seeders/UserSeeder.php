@@ -14,7 +14,7 @@ class UserSeeder extends Seeder
             ['nis_nip' => 'LAB001'],
             [
                 'name' => 'Laboran SIMLAB',
-                'email' => 'admin@mail.test',
+                'email' => 'laboran@simlab.test',
                 'role' => 'laboran',
                 'password' => Hash::make('password'),
             ]

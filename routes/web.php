@@ -20,7 +20,7 @@ Route::middleware('auth')->group(function () {
         ->name('dashboard');
 
     Route::middleware('role:laboran')->group(function () {
-        Route::resource('barang', BarangController::class);
+        Route::resource('barang', BarangController::class)->except(['show']);
 
         Route::get('/admin/peminjaman', [AdminPeminjamanController::class, 'index'])
             ->name('admin.peminjaman.index');
